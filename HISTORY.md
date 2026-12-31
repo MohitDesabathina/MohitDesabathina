@@ -15,7 +15,7 @@ These are statements from project documents. The GitHub dates below describe whe
 - **yieldcurvex** — A [commit dated March 14, 2021](https://github.com/MohitDesabathina/yieldcurvex/blob/4abc3a2d14686cb476fc30adf761df4f32764e64/data/treasury.csv#L2) contains Treasury observations labeled January 2, 2024.
 - **blockchain-trade-finance** — The [specification dated January 1, 2021](https://github.com/MohitDesabathina/blockchain-trade-finance/blob/e926cd084efbe6d6ae82080ae12caafddaf3c43e/SPEC.md#L3) discusses a 2024 acquisition.
 
-Older work logs also contain references to automation, including [an earlier LedgerCore log edit](https://github.com/MohitDesabathina/ledgercore/commit/d72e0755318de48d9753437bd507c940c41ea851). Those labels alone cannot attribute individual lines. I used OpenAI Codex for documentation, CI configuration and this evidence review.
+Older work logs also contain references to automation, including [an earlier LedgerCore log edit](https://github.com/MohitDesabathina/ledgercore/commit/d72e0755318de48d9753437bd507c940c41ea851). Those labels alone cannot attribute individual lines. I used OpenAI Codex for documentation, CI configuration, regression tests, billing report validation and this evidence review.
 
 ## December 2026 snapshot
 
