@@ -19,7 +19,7 @@ My personal projects explore how systems recover from interrupted writes, duplic
 | [CloudParcel](https://github.com/MohitDesabathina/cloudparcel) | Resume an interrupted upload from verified local parts before multipart transfer to S3Mock. |
 | [Credit Risk Prediction](https://github.com/MohitDesabathina/credit-risk-prediction) | Compare logistic regression and XGBoost on historical German credit data and inspect uncertainty in calibration estimates. |
 
-**Project history.** I developed the 39 projects listed here as personal work. These local demonstrations are independent of my employer. Some commit dates are reconstructed milestones and may differ from actual development dates.
+**Project history.** I published these 39 personal projects on GitHub in December 2026. They are independent of my employer. Their histories include reconstructed milestones, so the commit dates cannot establish when I wrote the code. I used OpenAI Codex to update the documentation and CI workflows. Each README links to a test case and the build results.
 
 ## Merged open-source contributions
 
@@ -31,7 +31,7 @@ My personal projects explore how systems recover from interrupted writes, duplic
 
 [All merged pull requests](https://github.com/search?q=is%3Apr+author%3AMohitDesabathina+is%3Amerged&type=pullrequests) · [Open pull requests](https://github.com/search?q=is%3Apr+author%3AMohitDesabathina+is%3Aopen&type=pullrequests)
 
-The pull requests describe the changes, regression tests and AI assistance. My forks are working copies of upstream projects.
+I used AI tools for these contributions. The linked PRs describe the assistance, which included writing patches and regression tests. My forks are working copies of upstream projects.
 
 ## More projects
 
