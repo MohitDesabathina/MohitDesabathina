@@ -1,7 +1,5 @@
 ## Projects
 
-These repositories are private. The links work for collaborators with access.
-
 | Area | Projects |
 | --- | --- |
 | Financial systems and payments | [Personal Expense Manager](https://github.com/MohitDesabathina/personal-expense-manager) · [Startup Financial Intelligence](https://github.com/MohitDesabathina/startup-financial-intelligence) · [Investment Portfolio API](https://github.com/MohitDesabathina/investment-portfolio-api) · [Subscription Billing](https://github.com/MohitDesabathina/subscription-billing) · [LedgerCore](https://github.com/MohitDesabathina/ledgercore) · [PayStream](https://github.com/MohitDesabathina/paystream) |
