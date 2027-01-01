@@ -4,6 +4,20 @@ I published these 39 personal projects together on December 30, 2026 (UTC). I’
 
 Some Git histories include reconstructed milestones. For example, Personal Expense Manager has a [commit dated January 2017](https://github.com/MohitDesabathina/personal-expense-manager/commit/9886f37c399917ba131e79b60bb651dc81813182), while its [release notes](https://github.com/MohitDesabathina/personal-expense-manager/blob/1674295cdd3dc8f7112c11af2d7aef49dc5023ef/RELEASE-NOTES.md#L3) date the implementation to December 2026. An early commit date alone can’t establish when I wrote that code.
 
+## Earlier repositories
+
+These five repositories predate the December 2026 portfolio. Each date links to GitHub’s repository record (the created_at field, UTC). Each source link opens a fixed revision. The dates establish when the repositories existed. They do not date every file or the later simulations.
+
+| Created on GitHub | Repository | Source snapshot |
+| --- | --- | --- |
+| [2019-02-14](https://api.github.com/repos/MohitDesabathina/Fish_market--Blockchain) | [Fish_market--Blockchain](https://github.com/MohitDesabathina/Fish_market--Blockchain) | [Tuna ownership transfers](https://github.com/MohitDesabathina/Fish_market--Blockchain/blob/29e09cc6d103a6cfd2f25156a44fa5c0ce45906b/logic.js) |
+| [2019-02-28](https://api.github.com/repos/MohitDesabathina/Certification--Blockchain) | [Certification--Blockchain](https://github.com/MohitDesabathina/Certification--Blockchain) | [Certificate contract](https://github.com/MohitDesabathina/Certification--Blockchain/blob/842cd62a6203e858fed584f7ffb6191ec05303e5/code.sol) |
+| [2020-04-27](https://api.github.com/repos/MohitDesabathina/Notes-Application--NoteJs) | [Notes-Application--NoteJs](https://github.com/MohitDesabathina/Notes-Application--NoteJs) | [Local notes storage](https://github.com/MohitDesabathina/Notes-Application--NoteJs/blob/12562cab05a1a4c87b97b8ca7d629b03d845962d/notes.js) |
+| [2020-05-12](https://api.github.com/repos/MohitDesabathina/Auction--Blockchain) | [Auction--Blockchain](https://github.com/MohitDesabathina/Auction--Blockchain) | [Token auction contract](https://github.com/MohitDesabathina/Auction--Blockchain/blob/f4778328de5c659be9a359f974e3c2f4096de6d8/contracts/Auction.sol) |
+| [2021-06-09](https://api.github.com/repos/MohitDesabathina/Blockchain-based-EHR) | [Blockchain-based-EHR](https://github.com/MohitDesabathina/Blockchain-based-EHR) | [EHR middleware and chaincode directory](https://github.com/MohitDesabathina/Blockchain-based-EHR/tree/112f7b341407ffdebf5637aa8cba23e0516643ac/ProjectEHR) |
+
+For an example of later maintenance, compare the [2020 notes implementation](https://github.com/MohitDesabathina/Notes-Application--NoteJs/blob/12562cab05a1a4c87b97b8ca7d629b03d845962d/notes.js) with the [December 2026 CLI update](https://github.com/MohitDesabathina/Notes-Application--NoteJs/commit/b6bb1522d5a8d7dae1ff21129e72c5c9234473e0). The original upload and the later dependency and test changes are separate commits.
+
 ## How the tests evolved in LedgerCore
 
 On December 31, 2026, a [duplicate transfer test](https://github.com/MohitDesabathina/ledgercore/blob/db4accb653a7af83da3caa65e424784dbf3dfacb/src/test/java/ledger/LedgerTest.java#L54) submitted the same transfer 12 times to a pool of six workers. All 12 calls returned the same sequence number, and the journal contained one entry. Reusing the request ID with a different amount failed.

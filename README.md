@@ -42,7 +42,7 @@ I used AI tools for these contributions. The linked PRs describe the assistance,
 
 ## Earlier work
 
-My 2019 GitHub projects include a [tuna tracking network](https://github.com/MohitDesabathina/Fish_market--Blockchain) and a [Solidity certificate exercise](https://github.com/MohitDesabathina/Certification--Blockchain). My [auction exercise](https://github.com/MohitDesabathina/Auction--Blockchain) followed in 2020 and a [health records prototype](https://github.com/MohitDesabathina/Blockchain-based-EHR) in 2021. The newer simulations below revisit those topics in separate implementations.
+My 2019 GitHub projects include a [tuna tracking network](https://github.com/MohitDesabathina/Fish_market--Blockchain) and a [Solidity certificate exercise](https://github.com/MohitDesabathina/Certification--Blockchain). My [auction exercise](https://github.com/MohitDesabathina/Auction--Blockchain) followed in 2020 and a [health records prototype](https://github.com/MohitDesabathina/Blockchain-based-EHR) in 2021. The newer simulations below revisit those topics in separate implementations. [View the early source files and creation records](https://github.com/MohitDesabathina/MohitDesabathina/blob/main/HISTORY.md#earlier-repositories).
 
 <details>
 <summary>Explore 33 more projects by topic</summary>
