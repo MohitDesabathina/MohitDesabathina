@@ -8,7 +8,12 @@ I build Java services that reconcile tax lots, validate incoming financial data 
 
 ## Selected projects
 
-What happens when a transfer arrives twice, a message goes missing or a staged upload loses a part? These personal projects explore those questions in Java and Python. They are independent of my employer.
+I use personal projects to explore how financial systems handle retries and partial failures. These projects are independent of my employer.
+
+- **LedgerCore** · What if a payment capture and a release compete for the same hold? [Two workers submit competing requests](https://github.com/MohitDesabathina/ledgercore/blob/5a86af1577f8b034b559ae9eb877bb4f3f92ed65/src/test/java/ledger/LedgerTest.java#L126). Only one can settle. The test retries the winner and checks the final balance and remaining hold. [Test run](https://github.com/MohitDesabathina/ledgercore/actions/runs/53212578989)
+- **EventFlow** · A duplicate event can arrive with a different quantity. [The consumer test](https://github.com/MohitDesabathina/eventflow/blob/5b985a342f8349464f2307120fdf9677f749f2a1/src/test/java/flow/IncidentTest.java#L120) checks that the original message is safe to retry and a changed payload is rejected even after the receipt exists. [Test run](https://github.com/MohitDesabathina/eventflow/actions/runs/53212583493)
+
+### More test cases
 
 | Project | Behavior under test | Evidence |
 | --- | --- | --- |
@@ -23,8 +28,10 @@ What happens when a transfer arrives twice, a message goes missing or a staged u
 
 ## Merged open-source contributions
 
+- [DataHub #22494](https://github.com/datahub-project/datahub/pull/22494) — A reviewer spotted that my initial error handling could trigger a second request with forced deletion enabled. I changed the exception type and added a regression test that checks for a single POST. [Review and approval](https://github.com/datahub-project/datahub/pull/22494#pullrequestreview-6532732760)
+- [AWS Labs #1979](https://github.com/awslabs/cli-agent-orchestrator/pull/1979) — Fixed vault lookups to use the stored key. After a reviewer showed how two similar filenames could lead to deleting the wrong note, I added a check that skips unsafe entries during migration. [Review example](https://github.com/awslabs/cli-agent-orchestrator/pull/1979#issuecomment-8088517604)
+
 - [Apache Druid #21379](https://github.com/apache/druid/pull/21379) — Kept carriage returns in query results from splitting rows in web console exports.
-- [DataHub #22494](https://github.com/datahub-project/datahub/pull/22494) — Replaced a JSON decoding error with an endpoint diagnostic when the Python SDK received HTML.
 - [ComfyUI Lora Manager #1311](https://github.com/willmiao/ComfyUI-Lora-Manager/pull/1311) — Preserved unsaved recipe activity during concurrent updates.
 - [llama.vscode #340](https://github.com/ggml-org/llama.vscode/pull/340) — Preserved Markdown examples at the boundaries of chat edits.
 - [Morphic #1176](https://github.com/miurla/morphic/pull/1176) — Prevented text truncation from splitting UTF-16 surrogate pairs.
@@ -32,6 +39,10 @@ What happens when a transfer arrives twice, a message goes missing or a staged u
 [All merged pull requests](https://github.com/search?q=is%3Apr+author%3AMohitDesabathina+is%3Amerged&type=pullrequests) · [Open pull requests](https://github.com/search?q=is%3Apr+author%3AMohitDesabathina+is%3Aopen&type=pullrequests)
 
 I used AI tools for these contributions. The linked PRs describe the assistance, which included writing patches and regression tests. My forks are working copies of upstream projects.
+
+## Earlier work
+
+My 2019 GitHub projects include a [tuna tracking network](https://github.com/MohitDesabathina/Fish_market--Blockchain) and a [Solidity certificate exercise](https://github.com/MohitDesabathina/Certification--Blockchain). My [auction exercise](https://github.com/MohitDesabathina/Auction--Blockchain) followed in 2020 and a [health records prototype](https://github.com/MohitDesabathina/Blockchain-based-EHR) in 2021. The newer simulations below revisit those topics in separate implementations.
 
 <details>
 <summary>Explore 33 more projects by topic</summary>
