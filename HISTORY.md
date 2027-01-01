@@ -1,10 +1,16 @@
 # Project history and test records
 
-I made these 39 personal repositories public on December 30, 2026 UTC. Their Git histories include reconstructed milestones. An older date on a commit or a project label cannot establish when I wrote that implementation.
+I published these 39 personal projects together on December 30, 2026 (UTC). I’ve revisited projects over time, so the year attached to a project can differ from the date I built the version you see here.
 
-## What the original files record
+Some Git histories include reconstructed milestones. For example, Personal Expense Manager has a [commit dated January 2017](https://github.com/MohitDesabathina/personal-expense-manager/commit/9886f37c399917ba131e79b60bb651dc81813182), while its [release notes](https://github.com/MohitDesabathina/personal-expense-manager/blob/1674295cdd3dc8f7112c11af2d7aef49dc5023ef/RELEASE-NOTES.md#L3) date the implementation to December 2026. An early commit date alone can’t establish when I wrote that code.
 
-These are statements from project documents. The GitHub dates below describe when repositories and workflow runs appeared on the platform.
+## How the tests evolved in LedgerCore
+
+On December 31, 2026, a [concurrent transfer test](https://github.com/MohitDesabathina/ledgercore/blob/db4accb653a7af83da3caa65e424784dbf3dfacb/src/test/java/ledger/LedgerTest.java#L54) checked that 12 concurrent submissions of the same transfer produced one journal entry. It also checked that reusing the request ID with a different amount failed.
+
+What if the amount stays the same but a retry points to a different hold? [A later regression test](https://github.com/MohitDesabathina/ledgercore/commit/eb982f50713468935a903bbf2201b681fc0badde) creates two equal holds and checks that the system rejects the switch while still accepting a retry against the original hold. [The build passed on GitHub Actions](https://github.com/MohitDesabathina/ledgercore/actions/runs/53049817552).
+
+## Dates in the original project files
 
 - **decentralized-auction** — The [original specification](https://github.com/MohitDesabathina/decentralized-auction/blob/482d8730d51d148d589cc0ae2bc9ad1f2aaf9251/SPEC.md#L3) assigns the auction to 2019 and records December 2026 as the implementation start.
 - **digital-certificate-verification** — The [original specification](https://github.com/MohitDesabathina/digital-certificate-verification/blob/585cc8817fd73ae43f091ee145d61aace93126b1/SPEC.md#L3) uses 2018 as a portfolio label. It records implementation starting in December 2026.
