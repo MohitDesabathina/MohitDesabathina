@@ -4,7 +4,7 @@
 
 I build Java services that reconcile tax lots, validate incoming financial data and track failures in event-driven workflows on AWS. I hold an MS in Financial Technology and Analytics from The University of Texas at Dallas.
 
-[LinkedIn](https://www.linkedin.com/in/mohitdesabathina) · [Project history](https://github.com/MohitDesabathina/MohitDesabathina/blob/main/HISTORY.md) · [CI measurements](https://github.com/MohitDesabathina/MohitDesabathina/blob/main/measurements/README.md) · [Merged pull requests](https://github.com/search?q=is%3Apr+author%3AMohitDesabathina+is%3Amerged&type=pullrequests)
+[Mohit.desabathina@gmail.com](mailto:Mohit.desabathina@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohitdesabathina) · [Project history](https://github.com/MohitDesabathina/MohitDesabathina/blob/main/HISTORY.md) · [CI measurements](https://github.com/MohitDesabathina/MohitDesabathina/blob/main/measurements/README.md) · [Merged pull requests](https://github.com/search?q=is%3Apr+author%3AMohitDesabathina+is%3Amerged&type=pullrequests)
 
 ## Selected projects
 
