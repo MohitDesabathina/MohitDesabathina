@@ -2,7 +2,7 @@
 
 I published these 39 personal projects together on December 30, 2026 (UTC). I’ve revisited projects over time, so the year attached to a project can differ from the date I built the version you see here.
 
-Some Git histories include reconstructed milestones. For example, Personal Expense Manager has a [commit dated January 2017](https://github.com/MohitDesabathina/personal-expense-manager/commit/9886f37c399917ba131e79b60bb651dc81813182), while its [release notes](https://github.com/MohitDesabathina/personal-expense-manager/blob/1674295cdd3dc8f7112c11af2d7aef49dc5023ef/RELEASE-NOTES.md#L3) date the implementation to December 2026. An early commit date alone can’t establish when I wrote that code.
+All 39 projects include reconstructed milestones. For example, Personal Expense Manager has a [commit dated January 2017](https://github.com/MohitDesabathina/personal-expense-manager/commit/9886f37c399917ba131e79b60bb651dc81813182), while its [release notes](https://github.com/MohitDesabathina/personal-expense-manager/blob/1674295cdd3dc8f7112c11af2d7aef49dc5023ef/RELEASE-NOTES.md#L3) date the implementation to December 2026. An early commit date alone can’t establish when I wrote that code.
 
 ## Earlier repositories
 
@@ -24,6 +24,10 @@ On December 31, 2026, a [duplicate transfer test](https://github.com/MohitDesaba
 
 What if the amount stays the same but a retry points to a different hold? [A later regression test](https://github.com/MohitDesabathina/ledgercore/commit/eb982f50713468935a903bbf2201b681fc0badde) creates two equal holds and checks that the system rejects the switch while still accepting a retry against the original hold. [The build passed on GitHub Actions](https://github.com/MohitDesabathina/ledgercore/actions/runs/53049817552).
 
+## Dependency release dates
+
+The [dependency records](dependency-dates.csv) link 83 version references in 43 files across the 39 repositories to their release records. Each listed release date is later than the date on the linked commit. The table counts each occurrence separately when projects share a dependency. The dates describe the selected revisions and releases. They cannot establish when work on each project began.
+
 ## Dates in the original project files
 
 - **decentralized-auction** — The [original specification](https://github.com/MohitDesabathina/decentralized-auction/blob/482d8730d51d148d589cc0ae2bc9ad1f2aaf9251/SPEC.md#L3) assigns the auction to 2019 and records December 2026 as the implementation start.
@@ -35,7 +39,7 @@ What if the amount stays the same but a retry points to a different hold? [A lat
 - **yieldcurvex** — A [commit dated March 14, 2021](https://github.com/MohitDesabathina/yieldcurvex/blob/4abc3a2d14686cb476fc30adf761df4f32764e64/data/treasury.csv#L2) contains Treasury observations labeled January 2, 2024.
 - **blockchain-trade-finance** — The [specification dated January 1, 2021](https://github.com/MohitDesabathina/blockchain-trade-finance/blob/e926cd084efbe6d6ae82080ae12caafddaf3c43e/SPEC.md#L3) discusses a 2024 acquisition.
 
-Older work logs also contain references to automation, including [an earlier LedgerCore log edit](https://github.com/MohitDesabathina/ledgercore/commit/d72e0755318de48d9753437bd507c940c41ea851). Those labels alone cannot attribute individual lines. I used OpenAI Codex for documentation, CI configuration, regression tests, billing report validation and this evidence review.
+Older work logs also contain references to automation, including [an earlier LedgerCore log edit](https://github.com/MohitDesabathina/ledgercore/commit/d72e0755318de48d9753437bd507c940c41ea851). Those labels alone cannot attribute individual lines. I used OpenAI Codex for implementation changes, documentation, CI configuration, regression tests, billing report validation and this evidence review.
 
 ## December 2026 snapshot
 
